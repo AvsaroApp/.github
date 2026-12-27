@@ -1,14 +1,30 @@
 # Avsaro
 
-Avsaro connects customers with trusted local service providers. Discover services, book appointments, and manage your bookings in one place.
+**Trusted help for your home, in one app.**
+
+Avsaro is a local services marketplace for India. It connects customers with nearby providers for cleaning, plumbing, electrical work, AC service and more. Coming soon at [avsaro.in](https://www.avsaro.in).
+
+## For customers
+
+- **Find** services and providers near you.
+- **Book** a time that suits you, with an estimate before you confirm.
+- **Follow** each visit, then pay and leave a review after the job.
+
+## For providers
+
+- **Offer** your services in the areas you cover.
+- **Plan** your availability and jobs in one place.
+- **Track** your earnings.
 
 ## Our repositories
 
-- [Avsaro](https://github.com/AvsaroApp/Avsaro) — Avsaro’s main application
-- [AvsaroMobileApp](https://github.com/AvsaroApp/AvsaroMobileApp) — Avsaro for mobile
+| Repository                                                      | What it is                                                  |
+| --------------------------------------------------------------- | ----------------------------------------------------------- |
+| [Avsaro](https://github.com/AvsaroApp/Avsaro)                   | The main application: the website and the service behind it |
+| [AvsaroMobileApp](https://github.com/AvsaroApp/AvsaroMobileApp) | The Android and iOS app                                     |
 
-We’re building tools to make finding and managing local services simpler.
+These repositories are private, so their links open only for members.
 
----
+## Contact
 
-Questions or feedback? Open an issue in the relevant repository.
+Questions or feedback? Write to [support@avsaro.in](mailto:support@avsaro.in).
